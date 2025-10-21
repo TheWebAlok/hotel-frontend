@@ -1,0 +1,86 @@
+/* Center the container */
+.container {
+  max-width: 500px;
+  margin: 60px auto;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 30px 40px;
+  font-family: 'Poppins', sans-serif;
+  transition: 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-3px);
+}
+
+h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 25px;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+/* Inputs and textarea */
+form input,
+form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 18px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  background-color: #f9fafc;
+  transition: 0.2s ease;
+  outline: none;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #3498db;
+  background-color: #fff;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.4);
+}
+
+/* File input */
+input[type="file"] {
+  border: 1px dashed #aaa;
+  padding: 12px;
+  cursor: pointer;
+  background-color: #fefefe;
+}
+
+/* Button style */
+button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  background-color: #3498db;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: #2980b9;
+  transform: translateY(-2px);
+}
+
+button[type="submit"]:active {
+  transform: scale(0.98);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container {
+    padding: 25px 20px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+}

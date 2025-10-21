@@ -1,0 +1,64 @@
+.edit-event-section {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+.edit-event-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.edit-event-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.edit-event-form label {
+  font-weight: 500;
+}
+
+.edit-event-form input,
+.edit-event-form textarea {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 100%;
+}
+
+.edit-event-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.edit-event-form button {
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.edit-event-form button:hover {
+  background-color: #0056b3;
+}
+
+.edit-event-form button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.current-image {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}

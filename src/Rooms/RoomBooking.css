@@ -1,0 +1,82 @@
+
+/* Container */
+.room-booking-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  border: 1px solid #c43131;
+  border-radius: 10px;
+  background-color: #fefefe;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.room-booking-container h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Image */
+.room-booking-container img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  object-fit: cover;
+}
+
+/* Description & Price */
+.room-booking-container p {
+  color: #555;
+  line-height: 1.5;
+}
+
+.room-booking-container h3 {
+  color: #222;
+  margin-top: 10px;
+}
+
+/* Button */
+.room-booking-container button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.3s ease;
+  margin-top: 10px;
+}
+
+.room-booking-container button:hover {
+  background-color: #2980b9;
+}
+
+/* Form */
+.room-booking-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.room-booking-container input {
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .room-booking-container {
+    padding: 1rem;
+    margin: 1rem;
+  }
+
+  .room-booking-container button {
+    width: 100%;
+  }
+}
