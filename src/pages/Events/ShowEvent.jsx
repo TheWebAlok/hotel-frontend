@@ -13,7 +13,7 @@ function ShowEvent() {
   // Fetch all events
   const fetchEventd = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/events");
+      const res = await axios.get("https://hotel-backend-rho.vercel.app/api/events");
       setEventd(res.data);
     } catch (err) {
       console.error("Error fetching events:", err);
@@ -27,7 +27,7 @@ function ShowEvent() {
   const handleDelete = async (id) => {
     if (!window.confirm("Are you sure you want to delete this event?")) return;
     try {
-      await axios.delete(`http://localhost:5000/api/events/${id}`);
+      await axios.delete(`https://hotel-backend-rho.vercel.app/api/events/${id}`);
       setEventd(eventd.filter((ev) => ev._id !== id));
       toast.success("Event deleted successfully!");
     } catch (err) {
@@ -62,7 +62,7 @@ function ShowEvent() {
                   src={
                     ev.imageUrl.startsWith("http")
                       ? ev.imageUrl
-                      : `http://localhost:5000${ev.imageUrl}`
+                      : `https://hotel-backend-rho.vercel.app${ev.imageUrl}`
                   }
                   alt={ev.title}
                   className="showevent-image"

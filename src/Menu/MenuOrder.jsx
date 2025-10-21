@@ -19,7 +19,7 @@ function MenuOrder() {
 
   const fetchOrders = async () => {
     try {
-      const res = await fetch("http://localhost:5000/api/orders");
+      const res = await fetch("https://hotel-backend-rho.vercel.app/api/orders");
       if (!res.ok) throw new Error("Failed to fetch orders");
       const data = await res.json();
       setOrders(data);
@@ -45,7 +45,7 @@ function MenuOrder() {
     );
 
     try {
-      const res = await fetch(`http://localhost:5000/api/orders/${orderId}`, {
+      const res = await fetch(`https://hotel-backend-rho.vercel.app/api/orders/${orderId}`, {
         method: "PUT",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ items: newItems, totalPrice }),
@@ -71,7 +71,7 @@ function MenuOrder() {
     if (!result.isConfirmed) return;
 
     try {
-      const res = await fetch(`http://localhost:5000/api/orders/${orderId}`, {
+      const res = await fetch(`https://hotel-backend-rho.vercel.app/api/orders/${orderId}`, {
         method: "DELETE",
       });
       if (!res.ok) throw new Error("Failed to cancel order");
@@ -146,7 +146,7 @@ function MenuOrder() {
               <li key={index} className="order-item">
                 {item.image && (
                   <img
-                    src={`http://localhost:5000${item.image}`}
+                    src={`hhttps://hotel-backend-rho.vercel.app${item.image}`}
                     alt={item.name}
                     className="order-item-image"
                   />

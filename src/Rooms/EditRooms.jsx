@@ -22,7 +22,7 @@ const EditRooms = () => {
   useEffect(() => {
     const fetchRoom = async () => {
       try {
-        const res = await axios.get(`http://localhost:5000/api/rooms/${id}`);
+        const res = await axios.get(`https://hotel-backend-rho.vercel.app/api/rooms/${id}`);
         const room = res.data.room || res.data; // depending on backend
         setFormData({
           roomNumber: room.roomNumber || "",
@@ -66,7 +66,7 @@ const EditRooms = () => {
       data.append("description", formData.description);
       if (imageFile) data.append("image", imageFile); // append new image if selected
 
-      await axios.put(`http://localhost:5000/api/rooms/${id}`, data, {
+      await axios.put(`https://hotel-backend-rho.vercel.app/api/rooms/${id}`, data, {
         headers: { "Content-Type": "multipart/form-data" },
       });
 

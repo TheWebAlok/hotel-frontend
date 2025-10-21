@@ -24,7 +24,7 @@ function EditEvent() {
   useEffect(() => {
     const fetchEvent = async () => {
       try {
-        const res = await axios.get(`http://localhost:5000/api/events/${id}`);
+        const res = await axios.get(`https://hotel-backend-rho.vercel.app/api/events/${id}`);
         const ev = res.data;
         setEventData({
           title: ev.title,
@@ -68,7 +68,7 @@ function EditEvent() {
     if (selectedFile) formData.append("image", selectedFile);
 
     try {
-      await axios.put(`http://localhost:5000/api/events/${id}`, formData, {
+      await axios.put(`https://hotel-backend-rho.vercel.app/api/events/${id}`, formData, {
         headers: { "Content-Type": "multipart/form-data" },
       });
       toast.success("Event updated successfully!");
@@ -129,7 +129,7 @@ function EditEvent() {
             src={
               eventData.imageUrl.startsWith("http")
                 ? eventData.imageUrl
-                : `http://localhost:5000${eventData.imageUrl}`
+                : `https://hotel-backend-rho.vercel.app${eventData.imageUrl}`
             }
             alt="Event"
             className="current-image"

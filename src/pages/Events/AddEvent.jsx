@@ -48,7 +48,7 @@ const AddEvent = () => {
       data.append("description", formData.description);
       data.append("image", image); // must match backend multer field name
 
-      const res = await axios.post("http://localhost:5000/api/events", data, {
+      const res = await axios.post("https://hotel-backend-rho.vercel.app/api/events", data, {
         headers: { "Content-Type": "multipart/form-data" },
       });
 

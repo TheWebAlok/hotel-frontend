@@ -46,7 +46,7 @@ const BookingForm = () => {
   const handlePay = async () => {
     setLoading(true);
     try {
-      await axios.post('http://localhost:5000/api/bookings', {
+      await axios.post('https://hotel-backend-rho.vercel.app/api/bookings', {
         ...form,
         guests: Number(form.guests)
       }, {

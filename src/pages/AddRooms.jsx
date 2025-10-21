@@ -36,8 +36,8 @@ export default function AddRooms() {
     e.preventDefault();
     const method = editId ? "PUT" : "POST";
     const url = editId
-      ? `http://localhost:5000/api/rooms/${editId}`
-      : "http://localhost:5000/api/rooms";
+      ? `https://hotel-backend-rho.vercel.app/api/rooms/${editId}`
+      : "https://hotel-backend-rho.vercel.app/api/rooms";
 
     try {
       const res = await fetch(url, {
@@ -62,7 +62,7 @@ export default function AddRooms() {
 
   const handleDelete = async (id) => {
     if (!window.confirm("Delete this room?")) return;
-    await fetch(`http://localhost:5000/api/rooms/${id}`, { method: "DELETE" });
+    await fetch(`https://hotel-backend-rho.vercel.app/api/rooms/${id}`, { method: "DELETE" });
     toast.info("Room deleted");
     fetchRooms();
   };

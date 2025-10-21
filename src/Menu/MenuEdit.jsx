@@ -17,7 +17,7 @@ function MenuEdit() {
  useEffect(() => {
   const fetchMenuItem = async () => {
     try {
-      const res = await fetch(`http://localhost:5000/api/menus/${id}`);
+      const res = await fetch(`https://hotel-backend-rho.vercel.app/api/menus/${id}`);
       if (!res.ok) throw new Error("Failed to fetch item");
       const data = await res.json();
       setMenu(data);
@@ -47,7 +47,7 @@ function MenuEdit() {
       formData.append("description", menu.description);
       if (file) formData.append("image", file);
 
-      const res = await fetch(`http://localhost:5000/api/menus/${id}`, {
+      const res = await fetch(`https://hotel-backend-rho.vercel.app/api/menus/${id}`, {
         method: "PUT",
         body: formData,
       });
@@ -93,7 +93,7 @@ function MenuEdit() {
         <label>Image:</label>
         {menu.image && (
           <img
-            src={`http://localhost:5000${menu.image}`}
+            src={`https://hotel-backend-rho.vercel.app${menu.image}`}
             alt="Current"
             className="edit-preview"
           />

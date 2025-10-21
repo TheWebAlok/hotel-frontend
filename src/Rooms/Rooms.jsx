@@ -13,7 +13,7 @@ export default function Rooms() {
   // Fetch rooms from backend
   const fetchRooms = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/rooms");
+      const res = await axios.get("https://hotel-backend-rho.vercel.app/api/rooms");
       setRooms(res.data); // res.data is array of rooms
     } catch (err) {
       console.error("Error fetching rooms:", err);

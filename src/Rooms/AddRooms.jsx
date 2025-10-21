@@ -52,9 +52,9 @@ const AddRooms = () => {
       data.append("price", formData.price);
       data.append("description", formData.description);
       data.append("image", image); // field name must match backend upload.single("image")
-
+      
       // Send to backend
-      const res = await axios.post("http://localhost:5000/api/rooms", data, {
+      const res = await axios.post("https://hotel-backend-rho.vercel.app/api/rooms", data, {
         headers: { "Content-Type": "multipart/form-data" },
       });
 

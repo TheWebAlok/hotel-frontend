@@ -15,7 +15,7 @@ const AdminOrders = () => {
 
   const fetchOrders = async () => {
     try {
-      const res = await fetch("http://localhost:5000/api/orders");
+      const res = await fetch("https://hotel-backend-rho.vercel.app/api/orders");
       if (!res.ok) throw new Error("Failed to fetch orders");
       const data = await res.json();
       setOrders(data);
@@ -30,7 +30,7 @@ const AdminOrders = () => {
   // Update order status (e.g., Pending → Completed)
   const updateStatus = async (orderId, status) => {
     try {
-      const res = await fetch(`http://localhost:5000/api/orders/${orderId}`, {
+      const res = await fetch(`https://hotel-backend-rho.vercel.app/api/orders/${orderId}`, {
         method: "PUT",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ status }),
@@ -57,7 +57,7 @@ const AdminOrders = () => {
     if (!result.isConfirmed) return;
 
     try {
-      const res = await fetch(`http://localhost:5000/api/orders/${orderId}`, {
+      const res = await fetch(`https://hotel-backend-rho.vercel.app/api/orders/${orderId}`, {
         method: "DELETE",
       });
       if (!res.ok) throw new Error("Failed to delete order");

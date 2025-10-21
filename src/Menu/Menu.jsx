@@ -15,7 +15,7 @@ function Menu() {
   useEffect(() => {
     const fetchMenu = async () => {
       try {
-        const res = await fetch("http://localhost:5000/api/menus");
+        const res = await fetch("https://hotel-backend-rho.vercel.app/api/menus");
         if (!res.ok) throw new Error("Failed to fetch menu items");
         const data = await res.json();
         setMenuItems(data);
@@ -48,7 +48,7 @@ function Menu() {
         ],
       };
 
-      const res = await fetch("http://localhost:5000/api/orders", {
+      const res = await fetch("https://hotel-backend-rho.vercel.app/api/orders", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -104,7 +104,7 @@ function Menu() {
             <div key={item._id} className="menu-card">
               {item.image && (
                 <img
-                  src={`http://localhost:5000${item.image}`}
+                  src={`https://hotel-backend-rho.vercel.app${item.image}`}
                   alt={item.name}
                   className="menu-image"
                 />

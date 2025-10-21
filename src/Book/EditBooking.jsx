@@ -23,7 +23,7 @@ const EditBooking = () => {
   useEffect(() => {
     const fetchBooking = async () => {
       try {
-        const res = await axios.get(`http://localhost:5000/api/bookings/${id}`);
+        const res = await axios.get(`https://hotel-backend-rho.vercel.app/api/bookings/${id}`);
         const b = res.data;
         setForm({
           guestName: b.guestName,
@@ -53,7 +53,7 @@ const EditBooking = () => {
     e.preventDefault();
     setSaving(true);
     try {
-      await axios.put(`http://localhost:5000/api/bookings/${id}`, {
+      await axios.put(`https://hotel-backend-rho.vercel.app/api/bookings/${id}`, {
         ...form,
         guests: Number(form.guests)
       });

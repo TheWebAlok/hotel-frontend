@@ -11,7 +11,7 @@ const AllRooms = () => {
   // Fetch all rooms
   const fetchRooms = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/rooms");
+      const res = await axios.get("https://hotel-backend-rho.vercel.app/api/rooms");
       console.log("Fetched rooms:", res.data);
 
       // Handle backend returning either array or { rooms: [...] }
@@ -34,7 +34,7 @@ const AllRooms = () => {
     if (!window.confirm("Are you sure you want to delete this room?")) return;
     
     try {
-      await axios.delete(`http://localhost:5000/api/rooms/${id}`);
+      await axios.delete(`https://hotel-backend-rho.vercel.app/api/rooms/${id}`);
       setRooms((prevRooms) => prevRooms.filter((room) => room._id !== id));
       toast.success("Room deleted successfully!");
     } catch (err) {

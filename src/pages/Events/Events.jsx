@@ -10,7 +10,7 @@ const Events = () => {
 
   const fetchEvents = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/events");
+      const res = await axios.get("https://hotel-backend-rho.vercel.app/api/events");
       setEvents(res.data);
     } catch (err) {
       console.error("Error fetching events:", err);
@@ -42,7 +42,7 @@ const Events = () => {
                   src={
                     event.imageUrl.startsWith("http")
                       ? event.imageUrl
-                      : `http://localhost:5000${event.imageUrl}`
+                      : `https://hotel-backend-rho.vercel.app${event.imageUrl}`
                   }
                   alt={event.title}
                   className="event-image"

@@ -14,7 +14,7 @@ function MenuShow() {
 
   const fetchMenu = async () => {
     try {
-      const res = await fetch("http://localhost:5000/api/menus");
+      const res = await fetch("https://hotel-backend-rho.vercel.app/api/menus");
       if (!res.ok) throw new Error("Failed to fetch menu items");
       const data = await res.json();
       setMenuItems(data);
@@ -28,7 +28,7 @@ function MenuShow() {
   const handleDelete = async (id) => {
     if (!window.confirm("Are you sure you want to delete this item?")) return;
     try {
-      const res = await fetch(`http://localhost:5000/api/menus/${id}`, {
+      const res = await fetch(`https://hotel-backend-rho.vercel.app/api/menus/${id}`, {
         method: "DELETE",
       });
       if (!res.ok) throw new Error("Failed to delete menu item");
@@ -51,7 +51,7 @@ function MenuShow() {
           <div key={item._id} className="menu-card">
             {item.image && (
               <img
-                src={`http://localhost:5000${item.image}`}
+                src={`https://hotel-backend-rho.vercel.app${item.image}`}
                 alt={item.name}
                 className="menu-image"
               />

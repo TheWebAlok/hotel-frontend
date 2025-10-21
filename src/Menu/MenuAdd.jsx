@@ -32,7 +32,7 @@ function MenuAdd() {
       formData.append("description", e.target.description.value || "");
       if (image) formData.append("image", image);
 
-      const res = await fetch("http://localhost:5000/api/menus", {
+      const res = await fetch("https://hotel-backend-rho.vercel.app/api/menus", {
         method: "POST",
         body: formData,
       });
